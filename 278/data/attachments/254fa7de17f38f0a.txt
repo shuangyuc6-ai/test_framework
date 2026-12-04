@@ -1,2 +1,0 @@
-[00:05:36] [INFO] core.http_client - [GET] https://api.github.com/repos/torvalds/linux/topics  params=None  json=None
-[00:05:36] [INFO] core.http_client -   ← 200  {"names":[]}
