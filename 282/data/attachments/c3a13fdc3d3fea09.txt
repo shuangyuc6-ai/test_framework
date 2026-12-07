@@ -1,0 +1,2 @@
+[11:10:57] [INFO] core.http_client - [GET] https://api.github.com/search/repositories  params={'q': 'pytest', 'per_page': 5, 'sort': 'stars', 'order': 'desc'}  json=None
+[11:10:58] [INFO] core.http_client -   ← 200  {"total_count":71858,"incomplete_results":false,"items":[{"id":172227885,"node_id":"MDEwOlJlcG9zaXRvcnkxNzIyMjc4ODU=","name":"full-stack-fastapi-template","full_name":"fastapi/full-stack-fastapi-templ
