@@ -1,2 +1,0 @@
-[15:44:14] [INFO] core.http_client - [GET] https://restapi.amap.com/v3/weather/weatherInfo  params={'city': '110000'}  json=None
-[15:44:15] [INFO] core.http_client -   ← 200  {"status":"0","info":"INVALID_USER_KEY","infocode":"10001"}
